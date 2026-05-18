@@ -8,14 +8,13 @@
 
   imports = [
     ./shell.nix
-    ./nixvim.nix
+    ./nixvim/init.nix
   ];
 
   home.packages = with pkgs; [
     curl
     git
 
-    neovim
     nodejs
 
     wget

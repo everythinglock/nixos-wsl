@@ -7,10 +7,7 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    nixvim = {
-      url  = "github:nix-community/nixvim";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    nixvim.url  = "github:nix-community/nixvim";
   };
 
   outputs = { nixpkgs, home-manager, nixvim, ... }:
@@ -20,12 +17,12 @@
       username = "nixos";
     in {
       homeConfigurations.${username} = home-manager.lib.homeManagerConfiguration {
-	inherit pkgs;
-	modules = [
-	  ./home.nix
-	  nixvim.homeManagerModules.nixvim
-	];
-	extraSpecialArgs = { inherit username; };
+        inherit pkgs;
+        modules = [
+          ./home.nix
+          nixvim.homeModules.nixvim
+        ];
+        extraSpecialArgs = { inherit username; };
       };
     };
 }
