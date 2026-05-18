@@ -1,7 +1,9 @@
 {
+  plugins.lz-n.enable = true;
   imports = [
-    ./ui
-    ./lang
     ./ide
+    ./lsp
+    ./ui
+    ./utils
   ];
 }

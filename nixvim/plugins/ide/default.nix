@@ -1,6 +1,6 @@
 {
   imports = [
-    ./flash.nix
-    ./snacks.nix
+    ./treesitter.nix
+    ./completion.nix
   ];
 }
