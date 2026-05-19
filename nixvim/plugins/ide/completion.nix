@@ -1,6 +1,5 @@
 {
   plugins.luasnip.enable = true;
-
   plugins.blink-cmp = {
     enable = true;
     settings = {
@@ -21,10 +20,8 @@
           "select_prev"
           "fallback"
         ];
-        "<C-e>" = [ "hide" ];
-        "<C-space>" = [ "show" ]; # 手动触发补全
-        "<C-y>" = [ "accept" ]; # 专门用来“上屏”的键
-        # 回车：blink 完全不处理，直接交给 Neovim 换行
+        "<C-space>" = [ "show" ];
+        "<C-y>" = [ "accept" ];
         "<CR>" = [ "fallback" ];
         "<Tab>" = [
           "snippet_forward"

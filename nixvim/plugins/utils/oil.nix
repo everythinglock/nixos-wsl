@@ -16,22 +16,27 @@
         "`" = "actions.cd";
         "g." = "actions.toggle_hidden";
         "gx" = "actions.open_external";
-        };
-    };
-      skip_confirm_for_simple_edits = true;
-      view_options.show_hidden = false;
-      win_options = {
-        concealcursor = "ncv";
-        conceallevel = 3;
-        cursorcolumn = false;
-        foldcolumn = "0";
-        list = false;
-        signcolumn = "no";
-        spell = false;
-        wrap = false;
       };
     };
+    skip_confirm_for_simple_edits = true;
+    view_options.show_hidden = false;
+    win_options = {
+      concealcursor = "ncv";
+      conceallevel = 3;
+      cursorcolumn = false;
+      foldcolumn = "0";
+      list = false;
+      signcolumn = "no";
+      spell = false;
+      wrap = false;
+    };
+  };
   keymaps = [
-    { key = "-"; mode = "n"; action = "<cmd>Oil<cr>"; options.desc = "Open Oil File Manager"; }
+    {
+      key = "-";
+      mode = "n";
+      action = "<cmd>Oil<cr>";
+      options.desc = "Open Oil File Manager";
+    }
   ];
 }

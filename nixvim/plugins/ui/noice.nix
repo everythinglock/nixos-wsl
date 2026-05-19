@@ -20,5 +20,24 @@
       };
     };
   };
+  keymaps = [
+    {
+      key = "<leader>nm";
+      mode = "n";
+      action = "<cmd>NoiceSnacks<cr>";
+      options.desc = "Noice Messages";
+    }
+    {
+      key = "<leader>nl";
+      mode = "n";
+      action = "<cmd>NoiceLast<cr>";
+      options.desc = "Noice Last";
+    }
+    {
+      key = "<leader>nh";
+      mode = "n";
+      action = "<cmd>NoiceHistory<cr>";
+      options.desc = "Noice History";
+    }
+  ];
 }
-

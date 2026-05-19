@@ -2,7 +2,10 @@
 {
   plugins.treesitter = {
     enable = true;
-    lazyLoad.settings.event = [ "BufReadPre" "BufNewFile"];
+    lazyLoad.settings.event = [
+      "BufReadPre"
+      "BufNewFile"
+    ];
     settings = {
       indent.enable = true;
       highlight.enable = true;

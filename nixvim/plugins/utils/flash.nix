@@ -4,12 +4,47 @@
     lazyLoad.settings.event = "DeferredUIEnter";
   };
   keymaps = [
-    { key = "s"; mode = [ "n" "x" "o" ]; action = "<cmd>lua require('flash').jump()<cr>"; options.desc = "Flash"; }
-    { key = "S"; mode = [ "n" "x" "o" ]; action = "<cmd>lua require('flash').treesitter()<cr>"; options.desc = "Flash Treesitter"; }
-    { key = "r"; mode = "o"; action = "<cmd>lua require('flash').remote()<cr>"; options.desc = "Remote Flash"; }
-    { key = "R"; mode = [ "o" "x" ]; action = "<cmd>lua require('flash').treesitter_search()<cr>"; options.desc = "Treesitter Search"; }
-    { key = "<c-s>"; mode = [ "c" ]; action = "<cmd>lua require('flash').toggle()<cr>"; options.desc = "Toggle Flash Search"; }
+    {
+      key = "ss";
+      mode = [
+        "n"
+        "x"
+        "o"
+      ];
+      action = "<cmd>lua require('flash').jump()<cr>";
+      options.desc = "Flash";
+    }
+    {
+      key = "S";
+      mode = [
+        "n"
+        "x"
+        "o"
+      ];
+      action = "<cmd>lua require('flash').treesitter()<cr>";
+      options.desc = "Flash Treesitter";
+    }
+    {
+      key = "r";
+      mode = "o";
+      action = "<cmd>lua require('flash').remote()<cr>";
+      options.desc = "Remote Flash";
+    }
+    {
+      key = "R";
+      mode = [
+        "o"
+        "x"
+      ];
+      action = "<cmd>lua require('flash').treesitter_search()<cr>";
+      options.desc = "Treesitter Search";
+    }
+    {
+      key = "<c-s>";
+      mode = [ "c" ];
+      action = "<cmd>lua require('flash').toggle()<cr>";
+      options.desc = "Toggle Flash Search";
+    }
   ];
 
 }
-
