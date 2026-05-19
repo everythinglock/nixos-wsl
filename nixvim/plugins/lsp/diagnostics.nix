@@ -35,4 +35,11 @@
       };
     };
   };
+  keymaps = [
+    # ── 诊断跳转 ──
+    { mode = "n"; key = "[d"; action.__raw = ''vim.diagnostic.goto_prev''; options.desc = "Previous diagnostic"; }
+    { mode = "n"; key = "]d"; action.__raw = ''vim.diagnostic.goto_next''; options.desc = "Next diagnostic"; }
+    { mode = "n"; key = "<leader>df"; action.__raw = ''vim.diagnostic.open_float''; options.desc = "Show diagnostic float"; }
+    { mode = "n"; key = "<leader>dl"; action.__raw = ''vim.diagnostic.setloclist''; options.desc = "Send diagnostics to location list"; }
+  ];
 }

@@ -3,21 +3,23 @@
     enable = true;
     sources = {
       diagnostics = {
-        credo.enable = true; # requires credo to be defined in the mix file
-        golangci_lint.enable = true;
-        ktlint.enable = true;
+        # Nix 静态分析
         statix.enable = true;
+        # Go 代码质量检查
+        golangci_lint.enable = true;
       };
       formatting = {
-        fantomas.enable = true;
-        gleam_format.enable = true;
-        gofmt.enable = true;
-        goimports.enable = true;
-        ktlint.enable = true;
+        # Nix
         nixfmt.enable = true;
-        markdownlint.enable = true;
-        shellharden.enable = true;
-        shfmt.enable = true;
+        # Go
+        gofmt.enable = true;
+        goimports.enable = true; # 自动整理 imports
+        # Python（使用 Ruff 极速格式化，替代 black/isort）
+        black.enable = true;
+        # C / C++
+        clang_format.enable = true;
+        # Rust
+        rustfmt.enable = true;
       };
     };
   };

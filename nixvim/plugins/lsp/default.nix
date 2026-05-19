@@ -1,6 +1,6 @@
 {
   imports = [
-    ./lsp.nix
+    ./servers.nix
     ./fidget.nix
     ./none-ls.nix
     ./trouble.nix
