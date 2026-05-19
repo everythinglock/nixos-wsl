@@ -1,9 +1,11 @@
-{ pkgs, username, ... }:   # 标准模块格式，接收 pkgs, lib, config 等参数
+{ pkgs, username, ... }:
 
 {
-  home.username = username;
-  home.homeDirectory = "/home/${username}";
-  home.stateVersion = "25.11";
+  home = {
+    inherit username;
+    homeDirectory = "/home/${username}";
+    stateVersion = "25.11";
+  };
   nixpkgs.config = { allowUnfree = true; };
 
   imports = [
@@ -16,6 +18,8 @@
     git
 
     nodejs
+
+    python3
 
     wget
   ];

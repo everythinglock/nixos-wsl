@@ -1,25 +1,30 @@
+let
+  inherit (import ./settings.nix) diagnostics formatting;
+in
 {
   plugins.none-ls = {
     enable = true;
+    lazyLoad.settings.event = "LspAttach";
     sources = {
       diagnostics = {
         # Nix 静态分析
-        statix.enable = true;
+        ${diagnostics.nix}.enable = true;
         # Go 代码质量检查
-        golangci_lint.enable = true;
+        ${diagnostics.go}.enable = true;
       };
       formatting = {
         # Nix
-        nixfmt.enable = true;
+        ${formatting.nix}.enable = true;
         # Go
-        gofmt.enable = true;
-        goimports.enable = true; # 自动整理 imports
-        # Python（使用 Ruff 极速格式化，替代 black/isort）
-        black.enable = true;
+        ${formatting.go}.enable = true;
+        ${formatting.goImport}.enable = true;
+        # python
+        ${formatting.python}.enable = true;
+        ${formatting.pythonImport}.enable = true;
         # C / C++
-        clang_format.enable = true;
+        ${formatting.c}.enable = true;
         # Rust
-        rustfmt.enable = true;
+        ${formatting.rust}.enable = true;
       };
     };
   };

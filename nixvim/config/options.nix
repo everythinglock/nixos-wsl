@@ -21,7 +21,7 @@
     splitbelow = true;            # 水平分屏时新窗口在下方
     winblend = 10;                # 浮动窗口半透明（需终端支持）
     pumblend = 10;                # 补全菜单半透明
-    timeoutlen = 300;             # 按键序列等待时间（毫秒），让快捷键响应更快
+    timeoutlen = 500;             # 按键序列等待时间（毫秒），让快捷键响应更快
     updatetime = 200;             # 交换文件写入和 CursorHold 事件延迟
     swapfile = false;             # 不使用交换文件（可选，配合 undofile 够用）
     backup = false;               # 不生成备份文件

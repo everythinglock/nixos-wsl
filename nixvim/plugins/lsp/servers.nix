@@ -1,21 +1,22 @@
+let
+  inherit (import ./settings.nix) lsp;
+in
 {
-  plugins = {
-    lsp = {
-      enable = true;
-      inlayHints = true;
-      servers = {
-        clangd.enable = true;
-        lua_ls.enable = true;
-        nil_ls.enable = true;
-        pyright.enable = true;
-      };
-      keymaps.lspBuf = {
-        "gd" = "definition";
-        "gD" = "references";
-        "gt" = "type_definition";
-        "gi" = "implementation";
-        "K" = "hover";
-      };
+  plugins.lsp = {
+    enable = true;
+    inlayHints = true;
+    servers = {
+      ${lsp.c}.enable = true;
+      ${lsp.lua}.enable = true;
+      ${lsp.nil}.enable = true;
+      ${lsp.python}.enable = true;
+    };
+    keymaps.lspBuf = {
+      "gd" = "definition";
+      "gD" = "references";
+      "gt" = "type_definition";
+      "gi" = "implementation";
+      "K" = "hover";
     };
   };
 }
